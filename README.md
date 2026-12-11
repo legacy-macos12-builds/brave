@@ -20,8 +20,8 @@ This build targets macOS 12.0 and includes the OpenGL page compositing workaroun
 
 - [v1.97.59-macos12-metal-opengl](https://github.com/legacy-macos12-builds/brave/releases/tag/v1.97.59-macos12-metal-opengl) — Chromium 155, previous Metal/automatic OpenGL build with detailed GPU and synthetic performance validation.
 
-- [v155.1.97.0-macos12-metal](https://github.com/legacy-macos12-builds/brave/releases/tag/v155.1.97.0-macos12-metal) — v1.97.56 / Chromium 155.0.8059.40, original Metal baseline.
-- [v155.1.97.0-macos12-opengl](https://github.com/legacy-macos12-builds/brave/releases/tag/v155.1.97.0-macos12-opengl) — v1.97.56 with opt-in OpenGL and the New Tab backdrop fix. This older release requires selecting OpenGL manually on non-Metal Macs.
+- [v155.1.97.0-macos12-metal](https://github.com/amstel8/legacy-brave-electron-opengl/releases/tag/v155.1.97.0-macos12-metal) — v1.97.56 / Chromium 155.0.8059.40, original Metal baseline.
+- [v155.1.97.0-macos12-opengl](https://github.com/amstel8/legacy-brave-electron-opengl/releases/tag/v155.1.97.0-macos12-opengl) — v1.97.56 with opt-in OpenGL and the New Tab backdrop fix. This older release requires selecting OpenGL manually on non-Metal Macs.
 
 ## Source changes and build recipe
 
